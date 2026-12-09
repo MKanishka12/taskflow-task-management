@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Task Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- AUTHENTICATION SECTION -->
+    <section class="auth-container" id="authSection">
+
+        <div class="auth-card">
+
+            <div class="logo auth-logo">
+                <span class="logo-icon">✓</span>
+                <h2>TaskFlow</h2>
+            </div>
+
+            <h1 id="authTitle">Welcome Back!</h1>
+
+            <p class="auth-subtitle" id="authSubtitle">
+                Login to manage your daily tasks.
+            </p>
+
+            <!-- REGISTER NAME -->
+            <div class="form-group" id="nameGroup" style="display: none;">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <!-- EMAIL -->
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+
+            <!-- PASSWORD -->
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter your password">
+            </div>
+
+            <button class="auth-btn" id="authButton">
+                Login
+            </button>
+
+            <p class="auth-switch" id="authSwitch">
+                Don't have an account?
+                <a href="#" id="switchAuth">Register</a>
+            </p>
+
+            <p id="authMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- DASHBOARD CONTAINER -->
+    <div class="app-container" id="dashboard" style="display: none;">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <h2>TaskFlow</h2>
+            </div>
+
+            <p class="menu-label">MENU</p>
+
+            <nav class="navigation">
+                <a href="#" class="nav-item active">▦ Dashboard</a>
+                <a href="#" class="nav-item">☑ My Tasks</a>
+                <a href="#" class="nav-item">◷ Upcoming</a>
+                <a href="#" class="nav-item">✓ Completed</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="avatar">K</div>
+                    <div>
+                        <h4>Kanishka</h4>
+                        <p>Personal Workspace</p>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Manage your tasks and stay productive.</p>
+                </div>
+
+                <button class="add-task-btn">
+                    + Add New Task
+                </button>
+
+            </header>
+
+
+            <!-- WELCOME CARD -->
+            <section class="welcome-card">
+
+                <div>
+                    <p>WELCOME BACK 👋</p>
+                    <h2>Let's get things done!</h2>
+                    <span>Stay focused. You're doing great.</span>
+                </div>
+
+                <div class="welcome-icon">✦</div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2 id="totalTasks">0</h2>
+                    <span>All your tasks</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pendingTasks">0</h2>
+                    <span>Waiting to start</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>In Progress</p>
+                    <h2 id="progressTasks">0</h2>
+                    <span>Currently working</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2 id="completedTasks">0</h2>
+                    <span>Successfully finished</span>
+                </div>
+
+            </section>
+
+
+            <!-- ADD TASK FORM -->
+            <section class="add-task-form" id="addTaskForm" style="display: none;">
+
+                <h2>Create New Task</h2>
+
+                <input
+                    type="text"
+                    id="taskTitle"
+                    placeholder="Enter task title"
+                    required
+                >
+
+                <textarea
+                    id="taskDescription"
+                    placeholder="Enter task description"
+                ></textarea>
+
+                <select id="taskPriority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium" selected>Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <input type="date" id="taskDueDate">
+
+                <div class="form-actions">
+                    <button type="button" id="saveTaskBtn">Save Task</button>
+                    <button type="button" id="cancelTaskBtn">Cancel</button>
+                </div>
+
+                <p id="taskMessage"></p>
+
+            </section>
+
+
+            <!-- TASKS SECTION -->
+            <section class="tasks-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>My Tasks</h2>
+                        <p>Keep track of your daily activities.</p>
+                    </div>
+                </div>
+
+                <div id="taskList" class="task-list">
+
+                    <div class="empty-state">
+                        <h3>No tasks yet</h3>
+                        <p>Your tasks will appear here.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
