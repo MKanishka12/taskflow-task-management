@@ -755,3 +755,259 @@ body {
 .app-footer p {
     margin: 0;
 }
+
+
+/* ==========================================
+   TASKFLOW - MOBILE RESPONSIVE FIX
+========================================== */
+
+@media (max-width: 650px) {
+
+    /* Main layout */
+    .app-container {
+        flex-direction: column;
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    /* Mobile navigation bar */
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        height: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 16px;
+        border-right: none;
+        border-bottom: 1px solid #29293a;
+    }
+
+    .logo {
+        margin-bottom: 0;
+        flex: 1;
+        gap: 9px;
+    }
+
+    .logo-icon {
+        padding: 8px 11px;
+    }
+
+    .logo h2 {
+        display: block;
+        font-size: 19px;
+    }
+
+    .menu-label {
+        display: none;
+    }
+
+    /* Navigation links */
+    .navigation {
+        order: 3;
+        width: 100%;
+        flex-direction: row;
+        gap: 7px;
+        overflow-x: auto;
+        padding-bottom: 3px;
+    }
+
+    .nav-item,
+    .nav-item:not(.active) {
+        display: block;
+        flex-shrink: 0;
+        white-space: nowrap;
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+
+    /* Profile */
+    .sidebar-bottom {
+        margin-top: 0;
+    }
+
+    .profile {
+        padding-top: 0;
+        border-top: none;
+        gap: 0;
+    }
+
+    .profile div:not(.avatar) {
+        display: block;
+    }
+
+    .avatar {
+        width: 36px;
+        height: 36px;
+    }
+
+    /* Main content */
+    .main-content {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 22px 15px;
+    }
+
+    /* Top heading */
+    .topbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        margin-bottom: 22px;
+    }
+
+    .topbar h1 {
+        font-size: 25px;
+    }
+
+    .add-task-btn {
+        width: 100%;
+    }
+
+    /* Welcome card */
+    .welcome-card {
+        padding: 22px 18px;
+        margin-bottom: 22px;
+        border-radius: 14px;
+    }
+
+    .welcome-card h2 {
+        font-size: 19px;
+    }
+
+    .welcome-card span {
+        font-size: 12px;
+    }
+
+    .welcome-icon {
+        font-size: 32px;
+        flex-shrink: 0;
+    }
+
+    /* Statistics */
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+
+    .stat-card {
+        min-width: 0;
+        padding: 15px 12px;
+    }
+
+    .stat-card p {
+        font-size: 12px;
+    }
+
+    .stat-card h2 {
+        font-size: 25px;
+        margin: 10px 0 6px;
+    }
+
+    .stat-card span {
+        font-size: 10px;
+    }
+
+    /* Task section */
+    .tasks-section {
+        padding: 17px 13px;
+        border-radius: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .task-list {
+        width: 100%;
+    }
+
+    .task-card {
+        width: 100%;
+        padding: 16px;
+        margin-bottom: 12px;
+    }
+
+    .task-card h3 {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .task-card > p {
+        overflow-wrap: anywhere;
+    }
+
+    .task-details {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .task-details span {
+        font-size: 10px;
+        padding: 7px 9px;
+    }
+
+    .task-card button {
+        margin-top: 8px;
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    /* Add task form */
+    .add-task-form {
+        padding: 18px 14px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+
+    /* Footer */
+    .app-footer {
+        padding: 18px 10px;
+        font-size: 12px;
+        margin-top: 20px;
+    }
+}
+
+/* Extra small mobile screens */
+@media (max-width: 380px) {
+
+    .main-content {
+        padding: 18px 10px;
+    }
+
+    .welcome-card {
+        padding: 18px 13px;
+    }
+
+    .welcome-card h2 {
+        font-size: 17px;
+    }
+
+    .stat-card {
+        padding: 12px 9px;
+    }
+
+    .stat-card h2 {
+        font-size: 22px;
+    }
+
+    .navigation {
+        gap: 4px;
+    }
+
+    .nav-item,
+    .nav-item:not(.active) {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+}
